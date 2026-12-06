@@ -1,0 +1,83 @@
+{
+  "id": "ai-programmer",
+  "status": "draft",
+  "question": "现在的人工智能水平，能代替程序员写代码吗？如果有一天能写代码，是否会促使它发展自己的思维？",
+  "questionUrl": "https://www.zhihu.com/question/54500288",
+  "eraYear": 2017,
+  "category": "职场",
+  "hook": "AlphaGo 化名 Master，刚在网上连赢 60 局",
+  "options": [
+    {
+      "id": "a",
+      "stance": "不会被取代，AI 会像编译器一样帮人写",
+      "quote": "那么你用更“人类”的方式描述需求，机器人帮你写，从大的方向说还是这个模式，只是需要机器去理解你的描述",
+      "answerUrl": "https://www.zhihu.com/question/54500288/answer/139637365",
+      "authorName": "冒泡",
+      "showName": true,
+      "voteUpCount": 96,
+      "createTime": 1483766935,
+      "editTime": 1483766935,
+      "verdict": "confirmed",
+      "verdictNote": "今天用大白话让 AI 写代码已很常见，人仍要把需求说清、把结果把关",
+      "reasoning": "从编程方式的演变推"
+    },
+    {
+      "id": "b",
+      "stance": "低端编程先被取代，高端以后也难说",
+      "quote": "我觉得以后的低端编程工作，应该会被机器取代，至于高端编程工作，如果以后机器有了自我学习和进化的能力",
+      "answerUrl": "https://www.zhihu.com/question/54500288/answer/141621427",
+      "authorName": "知乎用户",
+      "showName": false,
+      "voteUpCount": 42,
+      "createTime": 1484736546,
+      "editTime": 1484737388,
+      "verdict": "evolving",
+      "verdictNote": "初级开发岗位确实减少约两成，但高级岗位在增加，结局未定",
+      "reasoning": "从岗位难易程度推"
+    },
+    {
+      "id": "c",
+      "stance": "程序员有一半可能被 AI 取代",
+      "quote": "而程序员也有一半可能会被AI取代。。。",
+      "answerUrl": "https://www.zhihu.com/question/31381946/answer/116352233",
+      "authorName": "Li Carly",
+      "showName": false,
+      "voteUpCount": 295,
+      "createTime": 1470948521,
+      "editTime": 1503581036,
+      "verdict": "evolving",
+      "verdictNote": "引的是“20 年内”的预测，期限未到；目前开发岗位总量没有减少",
+      "reasoning": "引用牛津大学的研究"
+    }
+  ],
+  "reality": {
+    "summary": "AI 已能按大白话写代码，开发岗位总量没降，初级岗位明显变少",
+    "facts": [
+      {
+        "text": "Stack Overflow 2025 年调查：84% 的开发者在用或打算用 AI 写代码，51% 的职业开发者每天用",
+        "sourceTitle": "2025 Stack Overflow Developer Survey：AI",
+        "sourceUrl": "https://survey.stackoverflow.co/2025/ai",
+        "publishTime": "2025-07"
+      },
+      {
+        "text": "斯坦福 2026 年 AI 指数：生成式 AI 兴起后，美国早期职业软件开发者就业降约 20%",
+        "sourceTitle": "报告称AI普及致初级程序员就业降20%（IT时代网）",
+        "sourceUrl": "https://news.qq.com/rain/a/20261012A092DD00",
+        "publishTime": "2026-10"
+      },
+      {
+        "text": "Indeed 统计：2025 年 2 月以来美国软件开发职位增长近 15%，增量七成是高级岗位",
+        "sourceTitle": "报告称AI普及致初级程序员就业降20%（IT时代网）",
+        "sourceUrl": "https://news.qq.com/rain/a/20261012A092DD00",
+        "publishTime": "2026-10"
+      }
+    ]
+  },
+  "lesson": "看清“工作方式会怎么变”的判断，比预测“多少岗位会消失”更经得起时间。AI 改变了写代码的方式，没有取代把需求想清楚的人。",
+  "today": {
+    "text": "今天的争论换成了“AI 会写代码了，还要不要学编程”，还是同一个问题。",
+    "hotQuestion": "AI 编程工具普及，程序员未来何去何从？",
+    "hotUrl": "https://www.zhihu.com/question/1962476460834031068"
+  },
+  "kanshan": "当年说“像编译器”的人，今天在用 AI 写代码。"
+}

@@ -1,0 +1,532 @@
+/* 知乎回旋镖 ·「时间裂隙 2015 ⇄ 2026」开屏动画模块（全类名以 .zp-splash 隔离，不污染宿主样式） */
+
+.zp-splash {
+  --zp-ink: #fff8e6;
+  --zp-sub: rgba(245, 236, 214, 0.92);
+  --zp-gold: #f5d97e;
+  --zp-cobalt: #bfe0ff;
+  --zp-bg: #0c111b;
+  --zp-serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --zp-sans: "HarmonyOS Sans SC", "PingFang SC", "Source Han Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --zp-mono: "JetBrains Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
+
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  overflow: hidden;
+  background: var(--zp-bg);
+  color: var(--zp-ink);
+  font-family: var(--zp-sans);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  isolation: isolate;
+}
+
+.zp-splash *,
+.zp-splash *::before,
+.zp-splash *::after {
+  box-sizing: border-box;
+}
+
+/* ---------- 镜头与双时代油画舞台 ---------- */
+.zp-splash-cam {
+  position: absolute;
+  inset: -28px;
+  transform: translate3d(var(--zp-px, 0px), var(--zp-py, 0px), 0);
+  transition: transform 0.85s cubic-bezier(0.2, 0.7, 0.25, 1);
+  will-change: transform;
+  pointer-events: none;
+}
+
+.zp-splash-stage {
+  position: absolute;
+  inset: 28px;
+  will-change: transform, opacity;
+}
+
+.zp-splash-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--zp-bx, 50%) var(--zp-by, 50%);
+  display: block;
+  pointer-events: none;
+  will-change: transform, opacity, clip-path;
+}
+
+.zp-splash-img-2015 {
+  z-index: 2;
+  clip-path: polygon(
+    0 0,
+    calc(var(--zp-split, 50%) + 6%) 0,
+    calc(var(--zp-split, 50%) - 6%) 100%,
+    0 100%
+  );
+}
+
+.zp-splash-img-2026 {
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .zp-splash.is-settled:not(.is-exiting) .zp-splash-img {
+    animation: zp-breathe 22s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes zp-breathe {
+  from { transform: scale(1) translate3d(0, 0, 0); }
+  to { transform: scale(1.032) translate3d(-0.5%, -0.35%, 0); }
+}
+
+/* 点击穿梭：两幅油画先略微错开并向前扑近镜头，平滑衔接到画布的油画径向穿跃光瀑 */
+.zp-splash.is-exiting .zp-splash-img-2015 {
+  transform: translate3d(-6%, 0, 0) scale(1.55);
+  opacity: 0;
+  transition: transform 0.34s cubic-bezier(0.32, 0, 0.18, 1), opacity 0.26s ease 0.08s;
+}
+
+.zp-splash.is-exiting .zp-splash-img-2026 {
+  transform: translate3d(6%, 0, 0) scale(1.55);
+  opacity: 0;
+  transition: transform 0.34s cubic-bezier(0.32, 0, 0.18, 1), opacity 0.26s ease 0.08s;
+}
+
+.zp-splash.is-exiting {
+  background: transparent;
+}
+
+/* ---------- 质感、护字暗纱、年代印记 ---------- */
+.zp-splash-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background-image: var(--zp-impasto);
+  background-size: 520px 520px;
+  mix-blend-mode: soft-light;
+  opacity: 0.28;
+  transition: opacity 0.35s ease;
+}
+
+.zp-splash.is-exiting .zp-splash-grain,
+.zp-splash.is-exiting .zp-splash-scrim {
+  opacity: 0;
+}
+
+.zp-splash-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(10, 14, 22, 0.78) 0%, rgba(10, 14, 22, 0.42) 26%, transparent 48%, transparent 74%, rgba(10, 14, 22, 0.7) 100%);
+  transition: opacity 0.3s ease;
+}
+
+.zp-splash-era {
+  position: absolute;
+  z-index: 6;
+  pointer-events: none;
+  font: 900 clamp(54px, 7.2vw, 114px)/0.9 var(--zp-mono);
+  letter-spacing: -0.04em;
+  opacity: 0;
+  transition: opacity 0.6s ease 0.4s, transform 0.35s ease;
+}
+
+.zp-splash-era-2015 {
+  left: clamp(24px, 4.5vw, 64px);
+  top: clamp(24px, 4.5vh, 48px);
+  color: rgba(255, 248, 224, 0.94);
+  text-shadow: 0 3px 22px rgba(24, 16, 6, 0.75), 0 0 10px rgba(24, 16, 6, 0.48);
+  transform: translate3d(-18px, 0, 0) scale(var(--zp-e15, 1));
+}
+
+.zp-splash-era-2026 {
+  right: clamp(24px, 4.5vw, 64px);
+  bottom: clamp(28px, 5vh, 54px);
+  color: rgba(196, 228, 255, 0.95);
+  text-shadow: 0 4px 26px rgba(6, 12, 28, 0.85);
+  transform: translate3d(18px, 0, 0) scale(var(--zp-e26, 1));
+}
+
+.zp-splash.is-ready .zp-splash-era {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.zp-splash.is-ready .zp-splash-era-2015 {
+  transform: scale(var(--zp-e15, 1));
+}
+
+.zp-splash.is-ready .zp-splash-era-2026 {
+  transform: scale(var(--zp-e26, 1));
+}
+
+.zp-splash.is-exiting .zp-splash-era {
+  opacity: 0;
+  transition: opacity 0.24s ease;
+}
+
+/* ---------- 画布层（微风落叶 / 夜雨涟漪 / 裂隙微光 / 油画光瀑穿梭） ---------- */
+.zp-splash-fx,
+.zp-splash-warp {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.zp-splash-fx {
+  z-index: 5;
+  transition: opacity 0.24s ease;
+}
+
+.zp-splash.is-exiting .zp-splash-fx {
+  opacity: 0;
+}
+
+.zp-splash-warp {
+  z-index: 9;
+}
+
+/* ---------- 排版与非按钮点击提示 ---------- */
+.zp-splash-ui {
+  position: absolute;
+  z-index: 7;
+  left: 50%;
+  top: clamp(26px, 5vh, 54px);
+  bottom: clamp(34px, 5.5vh, 60px);
+  transform: translateX(-50%);
+  text-align: center;
+  width: min(760px, 90vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.zp-splash-kicker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font: 700 13px/1 var(--zp-mono);
+  letter-spacing: 0.24em;
+  color: var(--zp-gold);
+  margin-bottom: 16px;
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  text-shadow: 0 2px 12px rgba(8, 12, 10, 0.72);
+}
+
+.zp-splash-kicker img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.zp-splash-title {
+  margin: 0;
+  font: 900 clamp(46px, 6.6vw, 96px)/1.06 var(--zp-serif);
+  letter-spacing: 0.03em;
+  color: var(--zp-ink);
+  text-shadow:
+    0 3px 26px rgba(8, 12, 18, 0.86),
+    0 0 46px rgba(245, 217, 126, 0.24);
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+  transform: translate3d(0, 20px, 0);
+}
+
+.zp-splash-sub {
+  margin: 16px auto 0;
+  font: 500 clamp(16px, 1.5vw, 22px)/1.65 var(--zp-sans);
+  color: var(--zp-sub);
+  max-width: 24em;
+  text-shadow: 0 2px 16px rgba(8, 12, 18, 0.86);
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+}
+
+.zp-splash-cue {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+}
+
+.zp-splash-ring {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+
+.zp-splash-ring i {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(245, 217, 126, 0.8);
+}
+
+.zp-splash-ring b {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--zp-gold);
+  box-shadow: 0 0 14px 3px rgba(255, 214, 110, 0.8);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .zp-splash.is-settled .zp-splash-ring i:nth-child(1) {
+    animation: zp-ring-pulse 2.3s ease-out infinite;
+  }
+  .zp-splash.is-settled .zp-splash-ring i:nth-child(2) {
+    animation: zp-ring-pulse 2.3s ease-out 1.15s infinite;
+  }
+}
+
+@keyframes zp-ring-pulse {
+  0% { transform: scale(0.72); opacity: 0.92; }
+  100% { transform: scale(1.78); opacity: 0; }
+}
+
+.zp-splash-cue-text {
+  position: relative;
+  font: 700 15px/1.4 var(--zp-sans);
+  letter-spacing: 0.16em;
+  color: var(--zp-gold);
+  text-shadow: 0 2px 14px rgba(8, 12, 18, 0.9);
+  padding-bottom: 5px;
+}
+
+.zp-splash-cue-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(245, 217, 126, 0.85), rgba(191, 224, 255, 0.35));
+}
+
+.zp-splash.is-ready .zp-splash-kicker {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.55s ease 0.45s, transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) 0.45s;
+}
+
+.zp-splash.is-ready .zp-splash-title {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transform: none;
+  transition: opacity 0.6s ease 0.56s, clip-path 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.56s, transform 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.56s;
+}
+
+.zp-splash.is-ready .zp-splash-sub {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.6s ease 0.74s, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.74s;
+}
+
+.zp-splash.is-ready .zp-splash-cue {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.6s ease 1.05s, transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) 1.05s;
+}
+
+.zp-splash.is-exiting .zp-splash-ui {
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+/* ---------- 整屏无按钮点击入口 ---------- */
+.zp-splash-trigger {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.zp-splash-trigger:focus-visible {
+  outline: 3px solid var(--zp-gold);
+  outline-offset: -8px;
+}
+
+/* ---------- 桌面端磁性光标 ---------- */
+.zp-splash-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 12;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-120px, -120px, 0);
+  transition: opacity 0.22s ease;
+  display: none;
+}
+
+@media (any-pointer: fine) {
+  .zp-splash-cursor {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .zp-splash.has-cursor:not(.is-exiting) .zp-splash-cursor {
+    opacity: 1;
+  }
+}
+
+.zp-splash-cursor-dot {
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 232, 168, 0.9);
+  background: radial-gradient(circle, rgba(16, 28, 20, 0.34), rgba(255, 224, 140, 0.16) 62%, transparent 74%);
+  box-shadow: 0 0 0 1px rgba(10, 18, 14, 0.38), 0 0 18px rgba(255, 210, 110, 0.42);
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.22s ease;
+}
+
+.zp-splash-cursor-label {
+  margin-top: -17px;
+  margin-left: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(12, 20, 15, 0.82);
+  border: 1px solid rgba(245, 217, 126, 0.48);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.36);
+  font: 700 12px/1 var(--zp-sans);
+  letter-spacing: 0.14em;
+  color: #fff8e6;
+  white-space: nowrap;
+  transition: transform 0.22s ease;
+}
+
+.zp-splash-cursor.is-hot .zp-splash-cursor-dot {
+  transform: scale(1.42);
+  border-color: #ffe48c;
+}
+
+.zp-splash-cursor.is-hot .zp-splash-cursor-label {
+  transform: translateX(6px);
+}
+
+/* ---------- 手机端竖屏（上下对角分割，无缝露出 2015 与 2026 双角色） ---------- */
+@media (max-aspect-ratio: 1/1), (max-width: 760px) {
+  .zp-splash-img-2015 {
+    top: 0;
+    bottom: auto;
+    height: 64%;
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(var(--zp-split-mob, 78%) - 4%),
+      0 calc(var(--zp-split-mob, 78%) + 4%)
+    );
+  }
+
+  .zp-splash-img-2026 {
+    top: auto;
+    bottom: 0;
+    height: 66%;
+  }
+
+  .zp-splash-scrim {
+    background:
+      linear-gradient(180deg, rgba(10, 14, 22, 0.84) 0%, rgba(10, 14, 22, 0.44) 24%, transparent 44%, transparent 72%, rgba(10, 14, 22, 0.78) 100%);
+  }
+
+  .zp-splash-ui {
+    top: 56px;
+    bottom: 42px;
+  }
+
+  .zp-splash-kicker {
+    margin-bottom: 10px;
+    font-size: 12px;
+  }
+
+  .zp-splash-title {
+    font-size: clamp(38px, 11vw, 56px);
+  }
+
+  .zp-splash-sub {
+    margin-top: 10px;
+    font-size: 15px;
+    max-width: 20em;
+  }
+
+  .zp-splash-cue-text {
+    font-size: 14px;
+    letter-spacing: 0.12em;
+  }
+
+  .zp-splash.is-exiting .zp-splash-img-2015 {
+    transform: translate3d(0, -8%, 0) scale(1.55);
+  }
+
+  .zp-splash.is-exiting .zp-splash-img-2026 {
+    transform: translate3d(0, 8%, 0) scale(1.55);
+  }
+
+  .zp-splash-era {
+    font-size: 32px;
+  }
+
+  .zp-splash-era-2015 {
+    top: 16px;
+    left: 16px;
+  }
+
+  .zp-splash-era-2026 {
+    top: auto;
+    bottom: 18px;
+    right: 16px;
+  }
+}
+
+/* ---------- 减少动态偏好 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .zp-splash-stage,
+  .zp-splash-img {
+    transform: none !important;
+    transition: none !important;
+  }
+  .zp-splash-kicker,
+  .zp-splash-title,
+  .zp-splash-sub,
+  .zp-splash-cue,
+  .zp-splash-era {
+    opacity: 1 !important;
+    clip-path: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .zp-splash.is-exiting {
+    opacity: 0 !important;
+    transition: opacity 0.22s ease !important;
+  }
+  .zp-splash-cursor {
+    display: none !important;
+  }
+}

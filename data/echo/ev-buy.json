@@ -1,0 +1,144 @@
+{
+  "query": "新能源车值得买吗",
+  "generatedAt": 1796519594,
+  "cached": true,
+  "eras": [
+    {
+      "label": "2013—2016",
+      "mainstream": "摇号容易、有补贴免税，新能源车值得买",
+      "minority": "买新能源关键看环保，不是性能性价比",
+      "samples": [
+        {
+          "quote": "你问我好在哪儿，摇号容易啊！ 你摇不上号，你怎么买车？ 今年3月，两会发表了治理机动车尾气、推广新能源汽车的举措。行业发展，政策先行，这说明新能源汽车行业大热…",
+          "url": "https://www.zhihu.com/question/51126234/answer/124710447",
+          "authorName": "比利海灵顿",
+          "voteUpCount": 45,
+          "createTime": 1475461617,
+          "editTime": 1677510528
+        },
+        {
+          "quote": "第一，电动车和传统轿车的区别 首先，说一下电动车和传统轿车的区别：今天说的电动车为国产纯电动和油电混动的车型，以下就直接称为电动车了；它比传统的内燃机多了一套…",
+          "url": "https://www.zhihu.com/question/50154919/answer/135648836",
+          "authorName": "Motion",
+          "voteUpCount": 9,
+          "createTime": 1481615795,
+          "editTime": 1481615795
+        },
+        {
+          "quote": "首先我想说的是，新能源最重要的，并不在于性能和性价比，而是新能源的环保性能。个人认为，这也是新能源车最根本的研发目的。据我所知常见的新能源车大概有电动（以及以…",
+          "url": "https://www.zhihu.com/question/34767620/answer/59759457",
+          "authorName": "chen辰",
+          "voteUpCount": 6,
+          "createTime": 1439886500,
+          "editTime": 1439896312
+        }
+      ]
+    },
+    {
+      "label": "2017—2019",
+      "mainstream": "混动车有路权、能跑长途，但售价偏高",
+      "minority": "限牌城市值得买，不限牌不推荐",
+      "samples": [
+        {
+          "quote": "・部分地区可获得优先路权（如上海送牌照） ・不存在续航里程焦虑、可满足跑长途需求 ・系统效率较高，从理论上看这种混动模式下的长途驾驶体验相比于串联式的要好。 …",
+          "url": "https://www.zhihu.com/question/67428910/answer/560150504",
+          "authorName": "石头SKP",
+          "voteUpCount": 92,
+          "createTime": 1545813405,
+          "editTime": 1545977258
+        },
+        {
+          "quote": "上下班通勤的话，确实你在油费（电费），保养方面会省下一部分钱。不过在保险费用上要比油车高一些，因为是按照补贴前价格为基数，收取的保险费用。 如果你在北京的话，…",
+          "url": "https://www.zhihu.com/question/67428910/answer/415657541",
+          "authorName": "爱卡汽车",
+          "voteUpCount": 11,
+          "createTime": 1528778365,
+          "editTime": 1529631846
+        }
+      ]
+    },
+    {
+      "label": "2020—2022",
+      "mainstream": "电车电池寿命和质保长，比油车耐用",
+      "minority": "电车是趋势，但还在摸石头过河",
+      "samples": [
+        {
+          "quote": "那么结论也就出来了，真实续航，乘循环寿命，就是整组电池模块的真实寿命或者说里程。这一算真的很吓人，不得几十万甚至上百万公里？人歇车不歇的跑，想跑废电池也很难办…",
+          "url": "https://www.zhihu.com/question/512782458/answer/2387077301",
+          "authorName": "笨笨",
+          "voteUpCount": 552,
+          "createTime": 1647150266,
+          "editTime": 1648408042
+        },
+        {
+          "quote": "举个例子你一下就明白了，现在买油车就是49年入国军，都知道油车即将淘汰但是技术成熟安全系数高。是普通人一年也就一万多公里的行程，一年油费5k左右就够了，保养如…",
+          "url": "https://www.zhihu.com/question/518590737/answer/2604711807",
+          "authorName": "佟尧",
+          "voteUpCount": 162,
+          "createTime": 1659405095,
+          "editTime": 1659405095
+        }
+      ]
+    },
+    {
+      "label": "2023—2025",
+      "mainstream": "车企卷冰箱彩电大沙发，质量安全反而下滑",
+      "minority": "新手现在买新能源很合适，购买和通勤省心",
+      "samples": [
+        {
+          "quote": "有人说电车崛起让燃油车也降价了，这是好事，但致命的是，电车这些车企却把风向带偏了，他们不在用料，安全性，耐用性上下功夫，专门去卷冰箱彩电大沙发，本末倒置，还把…",
+          "url": "https://www.zhihu.com/question/397751632/answer/93925231724",
+          "authorName": "黑暗森林",
+          "voteUpCount": 16430,
+          "createTime": 1738810380,
+          "editTime": 1786674832
+        },
+        {
+          "quote": "新能源行业从业者。油车电车都卖过且深入了解过。 目前这个阶段对于新手来说直接入手新能源车是非常合适的选择。先来说说你买了电车会比油车多在哪里： 1.更简单的购…",
+          "url": "https://www.zhihu.com/question/518590737/answer/1967030996366005820",
+          "authorName": "素小什",
+          "voteUpCount": 4,
+          "createTime": 1761756735,
+          "editTime": 1761756735
+        }
+      ]
+    }
+  ],
+  "reality": {
+    "summary": "新能源车已经卖得很好，但保值低、换电池贵仍是现实顾虑。",
+    "facts": [
+      {
+        "text": "2025年新能源车销量1649万辆，新车销量占比接近一半。",
+        "sourceTitle": "新能源汽车开一年,到底值不值?-汽车之家",
+        "sourceUrl": "https://www.autohome.com.cn/ask/27104045.html"
+      },
+      {
+        "text": "电车三年保值率仅45%，换电池要花十几万。",
+        "sourceTitle": "还在无脑冲电车?三年保值率仅 45%,换电池要花十几万_腾讯新闻",
+        "sourceUrl": "https://news.qq.com/rain/a/20261205A0959500"
+      }
+    ]
+  },
+  "shift": "早先买电车主要图摇号、补贴和免税；后来限牌城市看中混动有路权、能跑长途，但嫌售价高；再后来夸电池寿命长、用车成本低；如今车多了，又更纠结保值、维修和换代快，买不买得看自家条件。",
+  "guess": {
+    "question": "现在看新能源车，你更认同哪种说法？",
+    "eraLabel": "2013—2016",
+    "options": [
+      {
+        "id": "a",
+        "text": "环保是根本，性能性价比次要"
+      },
+      {
+        "id": "b",
+        "text": "保值率低，折旧要算清"
+      },
+      {
+        "id": "c",
+        "text": "摇号容易、有补贴，值得买"
+      }
+    ],
+    "majorityId": "c",
+    "majorityNote": "那几年赞最多的 5 条回答里，站这边的那条赞最多。"
+  },
+  "disclaimer": "以上由 AI 根据知乎搜索摘要整理，可能有偏差，点原文看完整语境。"
+}

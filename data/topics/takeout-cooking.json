@@ -1,0 +1,63 @@
+{
+  "id": "takeout-cooking",
+  "status": "draft",
+  "question": "未来社会，叫外卖会变得比自己做饭更常见吗？",
+  "questionUrl": "https://www.zhihu.com/question/47889412",
+  "eraYear": 2017,
+  "category": "生活",
+  "hook": "2017 年，外卖 App 越来越火，不少人开始天天点外卖",
+  "options": [
+    {
+      "id": "a",
+      "stance": "会，外卖越方便，做饭的人越少",
+      "quote": "尽管实现方式各有千秋，但最终目的非常一致——节省时间精力，提供更多选择。这种情况下，自己做饭的动力在逐渐减少。",
+      "answerUrl": "https://www.zhihu.com/question/47889412/answer/118492150",
+      "authorName": "企鹅智酷",
+      "showName": false,
+      "voteUpCount": 2359,
+      "createTime": 1471948985,
+      "editTime": 1472008208,
+      "verdict": "premise_changed",
+      "verdictNote": "外卖大战最热那天美团餐饮单约 1 亿单，放在 14 亿人的一日三餐里仍是少数",
+      "reasoning": "从“人都想省事”推"
+    },
+    {
+      "id": "b",
+      "stance": "不会，真正的方向是半成品",
+      "quote": "真正的趋势是半成品食物，经过简单加工即可食用。这才是真正属于工业化社会的饮食方向。",
+      "answerUrl": "https://www.zhihu.com/question/47889412/answer/351580652",
+      "authorName": "caterpillar",
+      "showName": true,
+      "voteUpCount": 684,
+      "createTime": 1522118635,
+      "editTime": 1522118635,
+      "verdict": "confirmed",
+      "verdictNote": "预制菜 2024 年市场规模达 4850 亿元，一年增长 33.8%",
+      "reasoning": "从配送的人工成本推"
+    }
+  ],
+  "reality": {
+    "summary": "外卖越来越多，但没有取代做饭；加热就能吃的预制菜长成了几千亿的生意",
+    "facts": [
+      {
+        "text": "2025 年 7 月外卖大战最热的一天，美团当日餐饮订单超过 1 亿单",
+        "sourceTitle": "美团深夜晒战报：订单1.5亿（每日经济新闻）",
+        "sourceUrl": "https://www.nbd.com.cn/articles/2025-07-13/3942282.html",
+        "publishTime": "2025-07"
+      },
+      {
+        "text": "2024 年中国预制菜市场规模达 4850 亿元，同比增长 33.8%",
+        "sourceTitle": "2024-2025年中国预制菜产业发展蓝皮书（艾媒咨询）",
+        "sourceUrl": "https://report.iimedia.cn/tag/预制菜",
+        "publishTime": "2025-07"
+      }
+    ]
+  },
+  "lesson": "说中的一方没跟着“人都想省事”走，而是算了外卖背后的账：配送靠便宜的人工，一日三餐的需求省不掉。在全靠自己做和全靠外卖之间，折中的半成品最划算。看新东西会不会取代旧东西，先算清两边的成本。",
+  "today": {
+    "text": "今天的争论换成了“自己做饭到底比点外卖省不省钱”，算的还是同一笔账。",
+    "hotQuestion": "为什么我感觉自己做饭并没有比点外卖省钱？",
+    "hotUrl": "https://www.zhihu.com/question/438496778"
+  },
+  "kanshan": "684 赞的那条，算的是送外卖的人工账。"
+}

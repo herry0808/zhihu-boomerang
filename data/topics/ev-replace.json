@@ -1,0 +1,77 @@
+{
+  "id": "ev-replace",
+  "status": "draft",
+  "question": "为什么说电动车淘汰内燃机是大势所趋？",
+  "questionUrl": "https://www.zhihu.com/question/62556699",
+  "eraYear": 2017,
+  "category": "科技",
+  "hook": "2017 年，特斯拉 Model 3 刚开始交付，卡在产能上",
+  "options": [
+    {
+      "id": "a",
+      "stance": "不会，电池的毛病是原理决定的",
+      "quote": "化学充电电瓶能量密度过低、充电时间过长、循环及低温衰减明显、成本高寿命低等缺陷早就被技术理论和工程实践反复证明了是不可克服的",
+      "answerUrl": "https://zhuanlan.zhihu.com/p/28752232",
+      "authorName": "demobilize",
+      "showName": false,
+      "voteUpCount": 485,
+      "createTime": 1503562023,
+      "editTime": 1516854834,
+      "verdict": "premise_changed",
+      "verdictNote": "电池一年年改进，2025 年新能源车已占国内新车销量 47.9%",
+      "reasoning": "从电池原理推"
+    },
+    {
+      "id": "b",
+      "stance": "会，但只因为政治需要，消费者不买账",
+      "quote": "电动车会淘汰内燃机从目前来看只会有一个原因：政治需要。",
+      "answerUrl": "https://www.zhihu.com/question/62556699/answer/255094279",
+      "authorName": "一个kebab",
+      "showName": false,
+      "voteUpCount": 581,
+      "createTime": 1509836587,
+      "editTime": 1509843330,
+      "verdict": "premise_changed",
+      "verdictNote": "当年认为消费者不会买单；2025 年国内新能源车卖出 1649 万辆",
+      "reasoning": "类比欧洲推柴油车"
+    },
+    {
+      "id": "c",
+      "stance": "会，混动先过渡，最后是电动",
+      "quote": "一个全新的产品想要替代老的，需要一个中间状态，混动发动机正好扮演了一个角色",
+      "answerUrl": "https://www.zhihu.com/question/62556699/answer/201140576",
+      "authorName": "疯狂的罗斯特",
+      "showName": true,
+      "voteUpCount": 504,
+      "createTime": 1500542848,
+      "editTime": 1500606685,
+      "verdict": "confirmed",
+      "verdictNote": "替代正一步步发生：2025 年 12 月新能源车单月占比过半",
+      "reasoning": "从产品换代规律推"
+    }
+  ],
+  "reality": {
+    "summary": "2025 年国内新能源车卖出 1649 万辆，占新车销量 47.9%",
+    "facts": [
+      {
+        "text": "2025 年新能源汽车销量 1649 万辆，同比增长近 29%，占新车总销量 47.9%",
+        "sourceTitle": "3440万辆！2025中国车市再创新高（大河报）",
+        "sourceUrl": "https://www.163.com/dy/article/KJAHVR0H0527A3J9.html",
+        "publishTime": "2026-01"
+      },
+      {
+        "text": "2025 年 12 月，新能源汽车单月占新车销量 52.3%",
+        "sourceTitle": "3440万辆！2025中国车市再创新高（大河报）",
+        "sourceUrl": "https://www.163.com/dy/article/KJAHVR0H0527A3J9.html",
+        "publishTime": "2026-01"
+      }
+    ]
+  },
+  "lesson": "盯着“今天的电池不行”下结论的输了，看清“新东西要先过渡、再慢慢替代”的赢了。原理上的“不可能”，常常败给工程上一点点的改进。",
+  "today": {
+    "text": "今天大家在吵固态电池到底什么时候上车，还是“电池不行”和“会慢慢变好”的老争论。",
+    "hotQuestion": "现今固态电池到底什么时候能出来？用到车上什么时候？",
+    "hotUrl": "https://www.zhihu.com/question/1896609231525873092"
+  },
+  "kanshan": "原理上的“不可能”，有时只是还没做到。"
+}

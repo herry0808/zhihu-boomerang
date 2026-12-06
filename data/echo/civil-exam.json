@@ -1,0 +1,168 @@
+{
+  "query": "考公热会持续吗",
+  "generatedAt": 1796519523,
+  "cached": true,
+  "eras": [
+    {
+      "label": "2013—2016",
+      "mainstream": "就业难、经济不好，公务员稳定，考公成了出路",
+      "minority": "考公没那么热，更多是媒体放大的感觉",
+      "samples": [
+        {
+          "quote": "非985211简历投不出去，只有政府收简历，所以来考公务员。",
+          "url": "https://www.zhihu.com/question/36784494/answer/68997088",
+          "authorName": "沈达",
+          "voteUpCount": 36,
+          "createTime": 1445573928,
+          "editTime": 1445573928
+        },
+        {
+          "quote": "每年应届毕业生有700万，加上往届生大概这个数字在1000万左右。 每年国考报名人数在150万左右。 你觉得它热么？ 你之所以觉得热，是因为媒体将之过于焦点化…",
+          "url": "https://www.zhihu.com/question/20111750/answer/16246503",
+          "authorName": "十二",
+          "voteUpCount": 28,
+          "createTime": 1361971885,
+          "editTime": 1361971885
+        },
+        {
+          "quote": "公务员考试热的最主要原因是就业困难。 大学生就业形势之严峻形势逐年上升已经成为不争的事实。 这主要受经济形势不好这个大环境的影响。 而经济形势不好，带来的并不…",
+          "url": "https://www.zhihu.com/question/22489413/answer/21713009",
+          "authorName": "云端",
+          "voteUpCount": 14,
+          "createTime": 1389885327,
+          "editTime": 1389885327
+        }
+      ]
+    },
+    {
+      "label": "2017—2019",
+      "mainstream": "经济不好、职场不稳，公务员成了备选项",
+      "minority": "公考热不均衡，还可能是机构炒作",
+      "samples": [
+        {
+          "quote": "今年以来，国内外经济形势如何，大家心知肚明。中小微企业不好做、部分大企业甚至停止社招，所谓职场35岁淘汰定律，也绝非危言耸听。公务员成为很多人在职业选择的备选…",
+          "url": "https://www.zhihu.com/question/68057548/answer/525443677",
+          "authorName": "公考引路人",
+          "voteUpCount": 325,
+          "createTime": 1541407241,
+          "editTime": 1541407241
+        },
+        {
+          "quote": "一、公考的热度和地区的经济有关。刚才看了一些数据，天津接近2000的岗位才有3万多人报名。东部是发达地区，经济情况也很好。国企、外企、私企很多，这些都能够解决…",
+          "url": "https://www.zhihu.com/question/274010761/answer/373703721",
+          "authorName": "卡罗",
+          "voteUpCount": 2,
+          "createTime": 1524422022,
+          "editTime": 1524422022
+        },
+        {
+          "quote": "公务员舒服么？ 一些地方确实可以过的挺好，但别忘了，一部分人真的很苦逼。也别说什么“你觉得苦逼你不干啊”这种挨千刀的话，很显然不是每个人都对自己的工作爱的深切…",
+          "url": "https://www.zhihu.com/question/265979424/answer/304175801",
+          "authorName": "丁丁历险记",
+          "voteUpCount": 1,
+          "createTime": 1516944464,
+          "editTime": 1516944465
+        }
+      ]
+    },
+    {
+      "label": "2020—2022",
+      "mainstream": "经济不好，公务员能托底，考公竞争更激烈",
+      "minority": "考公会继续几年，但盛极必衰，终会降温",
+      "samples": [
+        {
+          "quote": "经济大萧条寒冬时期，现在本硕双211扶贫工程学校混毕业就失业的一堆堆的，尤其是绝大多数华而不实文科专业混的。 1，如今经济不景气时期考公的录取难度和录取比例要…",
+          "url": "https://www.zhihu.com/question/550936362/answer/2661368133",
+          "authorName": "多年之后",
+          "voteUpCount": 95,
+          "createTime": 1662387562,
+          "editTime": 1787193212
+        },
+        {
+          "quote": "所以说，公务员并不是有多好，只不过在经济形势不好的时候，公务员这份职业对于普通人是一个相对不错的选择。它下限比较高，可以给你一个稳定的托底，这一点对于普通人来…",
+          "url": "https://www.zhihu.com/question/519923020/answer/2396454776",
+          "authorName": "采菊散人",
+          "voteUpCount": 68,
+          "createTime": 1647654948,
+          "editTime": 1647654948
+        },
+        {
+          "quote": "会再继续些年，但是会停下的。 在停下之前，还需要几年，其热度会达到顶峰——考研考公考编，成为很多年轻人日常的一条选择。我毕业了，先考公考编看看，不行再说。考公…",
+          "url": "https://www.zhihu.com/question/461248580/answer/2284048932",
+          "authorName": "为好优姐姐",
+          "voteUpCount": 36,
+          "createTime": 1640312477,
+          "editTime": 1640312477
+        }
+      ]
+    },
+    {
+      "label": "2023—2025",
+      "mainstream": "考公热非常态，到顶后终会降温",
+      "minority": "短期不会降温，甚至可能更卷",
+      "samples": [
+        {
+          "quote": "直接说结论吧，不会了，我们今天看到的这种几百万人去抢破头报考的公务员热，本来就是一种非常态。 它不是历史的常态，更不会是未来的常态。 把时间拨回到十几年前，中…",
+          "url": "https://www.zhihu.com/question/632797077/answer/1960248153660954074",
+          "authorName": "Kaiser",
+          "voteUpCount": 693,
+          "createTime": 1760139579,
+          "editTime": 1760140876
+        },
+        {
+          "quote": "“政府要过紧日子……”不是随便说说的，看隔壁考公热的发展，中国考公热会在几年内达到顶峰，然后下降。 日本90年代进入考公热，曾经30:1的上岸率，韩国现在的考…",
+          "url": "https://www.zhihu.com/question/600692806/answer/48852956597",
+          "authorName": "号说",
+          "voteUpCount": 412,
+          "createTime": 1733442463,
+          "editTime": 1766489284
+        },
+        {
+          "quote": "考公热不会在几年内降温，甚至大概率会更卷。 你之所以觉得大家迟早会醒，是因为你已经身在体制，看到了形式主义、低效率、钱少、无意义的重复劳动，于是下意识推测人们…",
+          "url": "https://www.zhihu.com/question/1910124344568427594/answer/1982395131735860862",
+          "authorName": "乐杰",
+          "voteUpCount": 92,
+          "createTime": 1765419830,
+          "editTime": 1765419830
+        }
+      ]
+    }
+  ],
+  "reality": {
+    "summary": "2027年国考过审人数七年来首次回落，竞争比仍高，是否降温尚有争议",
+    "facts": [
+      {
+        "text": "2027年度国考过审345万人，比上一年减少26.8万，七年来首次下降",
+        "sourceTitle": "国考过审人数七连涨后首降,“考公热”降温了吗?|考研|联考|笔试|公考|王健_网易订阅",
+        "sourceUrl": "https://www.163.com/dy/article/LCU9CPAA0514CDBK.html"
+      },
+      {
+        "text": "2027年度国考竞争比约97∶1，招录规模缩减",
+        "sourceTitle": "过审人数减少26.8万,“考公热”降温? - 专家解读 - 新湖南",
+        "sourceUrl": "https://www.hunantoday.cn/news/xhn/202610/34104913.html"
+      }
+    ]
+  },
+  "shift": "早些年，大家把考公看成就业难下的稳定出路；后来觉得经济越差它越热；再往后有人认为会到顶降温，也有人认为短期只会更卷。",
+  "guess": {
+    "question": "你现在怎么看考公热会不会持续？",
+    "eraLabel": "2013—2016",
+    "options": [
+      {
+        "id": "a",
+        "text": "热度被媒体和集中招考放大"
+      },
+      {
+        "id": "b",
+        "text": "求稳跟风或靠背景"
+      },
+      {
+        "id": "c",
+        "text": "就业困难，考公是无奈选择"
+      }
+    ],
+    "majorityId": "c",
+    "majorityNote": "那几年赞最多的 5 条回答里，站这边的 2 条合计赞最多。"
+  },
+  "disclaimer": "以上由 AI 根据知乎搜索摘要整理，可能有偏差，点原文看完整语境。"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "guoman-dasheng",
+  "status": "draft",
+  "question": "从《龙之谷》到《大圣归来》再到《小门神》国产动画的春天是否要来了?",
+  "questionUrl": "https://www.zhihu.com/question/31972457",
+  "eraYear": 2015,
+  "category": "生活",
+  "hook": "《大圣归来》刚上映，满屏都在喊国产动画要崛起了",
+  "options": [
+    {
+      "id": "a",
+      "stance": "不是春天，但动画从此能靠票房赚钱，大钱会进来",
+      "quote": "所以他并不是标志着中国动画的春天到了，而是标志着中国动画可能将要像中国电影一样靠影片本身来赚钱了。",
+      "answerUrl": "https://www.zhihu.com/question/31972457/answer/54765102",
+      "authorName": "王沁青",
+      "showName": true,
+      "voteUpCount": 403,
+      "createTime": 1436679318,
+      "editTime": 1436890199,
+      "verdict": "confirmed",
+      "verdictNote": "十年后动画电影一年票房破 250 亿元，靠片子本身赚钱成了常态",
+      "reasoning": "照真人电影的十年路推"
+    },
+    {
+      "id": "b",
+      "stance": "劣币驱逐良币，国产动画的春天不会来",
+      "quote": "我始终对中国的文化产业持悲观态度，没有一个良好的土壤，劣币驱逐良币的戏码仍然会不断上演。",
+      "answerUrl": "https://www.zhihu.com/question/31972457/answer/54972120",
+      "authorName": "喝醉的丁酒",
+      "showName": false,
+      "voteUpCount": 20,
+      "createTime": 1436808549,
+      "editTime": 1436808549,
+      "verdict": "premise_changed",
+      "verdictNote": "好片拿到了大票房，2025 年全年票房前十里有 3 部国产动画",
+      "reasoning": "拿过去的失望推未来"
+    }
+  ],
+  "reality": {
+    "summary": "2025 年动画电影票房破 250 亿元，《哪吒 2》成了全球动画电影票房冠军",
+    "facts": [
+      {
+        "text": "《哪吒之魔童闹海》全球票房 159.49 亿元，成为全球影史动画电影票房冠军",
+        "sourceTitle": "国产动画电影迎来新机遇（人民日报）",
+        "sourceUrl": "https://www.peopleweekly.cn/html/2026/wenshi_0108/263457.html",
+        "publishTime": "2026-01"
+      },
+      {
+        "text": "2025 年动画电影票房突破 250 亿元，占全年票房接近一半，前十名里有 3 部国产动画",
+        "sourceTitle": "国产动画电影迎来新机遇（人民日报）",
+        "sourceUrl": "https://www.peopleweekly.cn/html/2026/wenshi_0108/263457.html",
+        "publishTime": "2026-01"
+      },
+      {
+        "text": "第 38 届大众电影百花奖首次把最佳影片奖颁给动画片《哪吒之魔童闹海》",
+        "sourceTitle": "《哪吒之魔童闹海》获最佳影片奖，百花奖首次颁给动画片（澎湃新闻）",
+        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_33752417",
+        "publishTime": "2026-08"
+      }
+    ]
+  },
+  "lesson": "不盯着一部片有多好，而是看钱和人会不会因此流进这个行业，这种判断比喊“春天来了”或“没救了”都更经得起时间。一部爆款改变不了行业，它改变的是投钱的人怎么算账。",
+  "today": {
+    "text": "今天大家又在问：国漫十年内能不能超过日漫？还是同一个问题，只是对手换了。",
+    "hotQuestion": "国漫十年内有机会超越日漫吗？",
+    "hotUrl": "https://www.zhihu.com/question/2085157486156423466"
+  },
+  "kanshan": "一部片撑不起春天，但能让人愿意播种。"
+}

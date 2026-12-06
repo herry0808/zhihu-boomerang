@@ -1,0 +1,59 @@
+/* ---------- 任意话题：一整页往下滑 ---------- */
+/* 背景一幅画固定在后面，镜头随滚动从日出升到晴空，只动 transform；色调层只动 opacity */
+.ev-bg { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: #f3c9a8; pointer-events: none; }
+.ev-drift { position: absolute; inset: 0 -3%; animation: ev-drift 26s ease-in-out infinite alternate; will-change: transform; }
+@keyframes ev-drift { from { transform: translate3d(-1.2%, 0, 0); } to { transform: translate3d(1.2%, 0, 0); } }
+.ev-sky { position: absolute; left: 0; right: 0; top: 0; height: max(150vw, 130vh); background-size: cover; background-position: center; transform-origin: 50% 0; will-change: transform; }
+.ev-tint { position: absolute; inset: 0; opacity: 0; will-change: opacity; }
+.ev-tint.dawn { opacity: 1; background: linear-gradient(180deg, rgba(64, 44, 92, .22), rgba(255, 170, 120, .12) 60%, rgba(120, 60, 50, .16)); }
+.ev-tint.day { background: linear-gradient(180deg, rgba(255, 255, 255, .0), rgba(255, 246, 228, .14)); }
+.ev-tint.late { background: linear-gradient(180deg, rgba(26, 40, 84, .2), rgba(255, 214, 160, .1) 70%, rgba(40, 30, 60, .18)); }
+
+.ev { position: relative; z-index: 1; padding: 0 clamp(18px, 5vw, 64px) 0 clamp(18px, 14vw, 230px); }
+.ev-stop { min-height: 100vh; display: flex; align-items: center; padding: 14vh 0; }
+.ev-stop.head { min-height: 100vh; padding-top: 110px; }
+.ev-stop.era + .ev-stop.era, .ev-stop.era + .ev-stop.today { margin-top: 18vh; }
+.ev-stop.today { padding-bottom: 22vh; }
+.ev-in { width: 100%; max-width: 860px; padding: clamp(24px, 3.4vw, 44px); border-radius: 22px; background: rgba(255, 249, 236, .8); box-shadow: 0 24px 60px -30px rgba(60, 36, 20, .45), inset 0 0 0 1.5px rgba(255, 255, 255, .6); will-change: opacity, transform; }
+.ev-stop.head .ev-in { background: rgba(255, 249, 236, .72); }
+
+.ev-down { margin-top: 30px; display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 800; font-size: 16px; box-shadow: 0 5px 0 rgba(0, 0, 0, .22); }
+.ev-down span { display: inline-block; animation: ev-bob 1.4s ease-in-out infinite; }
+@keyframes ev-bob { 50% { transform: translateY(4px); } }
+
+.ev-samples { margin-top: 22px; display: grid; gap: 14px; }
+.ev-sample { background: var(--paper); padding: 18px 20px; border-radius: 4px; box-shadow: 0 10px 20px -14px rgba(60, 40, 10, .5); }
+.ev-sample .qt { font: 16px/1.8 var(--serif); }
+.ev-sample .meta { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 8px; font: 600 13px var(--mono); color: var(--ink2); }
+.ev-sample .src { color: var(--rust); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; padding: 4px 0; }
+.ev-sample .src:hover { color: var(--ink); }
+
+.ev-pair { margin-top: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.ev-card { background: var(--paper); padding: 22px 24px; border-radius: 6px; box-shadow: 0 10px 20px -14px rgba(60, 40, 10, .5); }
+.ev-card h5 { font: 800 13px var(--display); letter-spacing: .14em; color: var(--rust); margin-bottom: 10px; }
+.ev-card p { font-size: 17px; line-height: 1.8; font-weight: 600; }
+
+/* 左边的时间轴和右下角的年份（里程表一样滚） */
+.ev-rail { position: fixed; z-index: 2; left: clamp(20px, 4vw, 60px); top: 22vh; height: 56vh; width: 70px; opacity: 0; transition: opacity .5s; pointer-events: none; }
+.ev-rail.on { opacity: 1; }
+.ev-line { position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; background: rgba(42, 33, 22, .35); }
+.ev-rail span { position: absolute; left: 0; transform: translateY(-50%); padding-left: 20px; font: 800 13px var(--mono); color: rgba(42, 33, 22, .75); }
+.ev-rail span::before { content: ""; position: absolute; left: 3px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: #fff8ea; box-shadow: 0 0 0 2px rgba(42, 33, 22, .5); }
+.ev-dot { position: absolute; left: -1px; top: -8px; width: 16px; height: 16px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 3px #fff8ea, 0 0 18px rgba(255, 190, 80, .9); will-change: transform; }
+.ev-year { position: fixed; z-index: 2; right: clamp(18px, 4vw, 60px); bottom: clamp(14px, 5vh, 50px); display: flex; align-items: flex-end; gap: 6px; color: #fff9ec; text-shadow: 0 2px 24px rgba(60, 30, 40, .4); font: 900 clamp(56px, 8vw, 128px) var(--display); letter-spacing: -.03em; opacity: 0; transition: opacity .5s; pointer-events: none; }
+.ev-year.on { opacity: .92; }
+.ev-year i { font: 900 clamp(18px, 2vw, 28px) var(--display); font-style: normal; margin-bottom: .5em; }
+
+@media (max-width: 720px) {
+  .ev { padding: 0 14px; }
+  .ev-stop { padding: 10vh 0; }
+  .ev-stop.head { padding-top: 80px; }
+  .ev-rail { display: none; }
+  /* 手机：年份缩成顶条中间的一颗小牌子，不压住正文 */
+  .ev-year { top: 18px; bottom: auto; left: 50%; right: auto; transform: translateX(-50%); z-index: 51; align-items: center; gap: 2px; padding: 6px 12px; border-radius: 999px; background: rgba(23, 33, 58, .9); color: var(--sun); font-size: 22px; letter-spacing: 0; text-shadow: none; }
+  .ev-year.on { opacity: 1; }
+  .ev-year i { font-size: 13px; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ev-drift, .ev-down span { animation: none; }
+}

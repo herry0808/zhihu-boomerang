@@ -1,0 +1,136 @@
+{
+  "query": "AI 会取代翻译吗",
+  "generatedAt": 1796519495,
+  "cached": true,
+  "eras": [
+    {
+      "label": "2013—2016",
+      "mainstream": "机器暂时取代不了翻译，高级译员更吃香",
+      "minority": "翻译职业会萎缩，变成附属技能",
+      "samples": [
+        {
+          "quote": "这要看你定义的“翻译”是什么样的程度以及界限了，只要求翻译字面意思的话，现在技术应该已经能达到了吧。但短时间内，翻译仍然不能被取代，并且，高级的翻译人员会更吃…",
+          "url": "https://www.zhihu.com/question/31243030/answer/90365642",
+          "authorName": "chenzhuo8059737",
+          "voteUpCount": 144,
+          "createTime": 1457756465,
+          "editTime": 1457756465
+        },
+        {
+          "quote": "我理解他的意思是，以后单纯的翻译身份的职业会极少或者消亡，翻译会变成另外一个职业的附属技能而已，而且这个技能可以由人工智能来替代。 比如吧，你去国外旅游，需要…",
+          "url": "https://www.zhihu.com/question/42971004/answer/95065083",
+          "authorName": "江橙",
+          "voteUpCount": 6,
+          "createTime": 1460524029,
+          "editTime": 1460524029
+        }
+      ]
+    },
+    {
+      "label": "2017—2019",
+      "mainstream": "同传被AI取代多是噱头，业内不认",
+      "minority": "中低端翻译会被替代，高端同传冲击有限",
+      "samples": [
+        {
+          "quote": "现在在一些银行大堂已经有机器人大堂经理在值班了。 但是为什么老是拿同传被人工智能取代做文章呢？ 鄙人拙见，大概有以下原因： ・同传显得比较高大上，这种职业被机…",
+          "url": "https://www.zhihu.com/question/31243030/answer/256382025",
+          "authorName": "高大玉",
+          "voteUpCount": 107,
+          "createTime": 1510044239,
+          "editTime": 1510044239
+        },
+        {
+          "quote": "我先直接讲我的核心观点： 1.未来翻译这个职业会受到AI巨大的冲击，但是冲击是分层次的。高标准高要求的同声传译类受到冲击有限，中低端的翻译（旅游翻译，普通文字…",
+          "url": "https://www.zhihu.com/question/31243030/answer/317252898",
+          "authorName": "纸龙",
+          "voteUpCount": 62,
+          "createTime": 1518363984,
+          "editTime": 1518363984
+        }
+      ]
+    },
+    {
+      "label": "2020—2022",
+      "mainstream": "行业先丢利润，人才转行，普通从业者慢慢混不下去",
+      "minority": "AI能取代部分劣质翻译，但不能完全替代人工",
+      "samples": [
+        {
+          "quote": "很多人以为的消失，是人的消失：干这行的人少了，少到一个都没有了，这个行业才算真正消失。 但我认为更本质的消失，是钱的消失，也就是利润空间的消失。 红利少了，行…",
+          "url": "https://www.zhihu.com/question/548685644/answer/2631975345",
+          "authorName": "神们自己",
+          "voteUpCount": 2274,
+          "createTime": 1660751237,
+          "editTime": 1660810101
+        },
+        {
+          "quote": "关于人工智能的发展，我个人的看法是：虽然 AI 发展迅猛，但技术缺陷明显，能取代一部分劣质翻译，但仍然不能够完全替代人工翻译。 当前的神经机器翻译尽管比以前翻…",
+          "url": "https://www.zhihu.com/question/35111794/answer/1822126838",
+          "authorName": "SLHJ-Translator",
+          "voteUpCount": 31,
+          "createTime": 1617777330,
+          "editTime": 1617777330
+        }
+      ]
+    },
+    {
+      "label": "2023—2025",
+      "mainstream": "AI会几十种语言，很多场合比人更有优势",
+      "minority": "AI全面替代不可能，人机协作才是主流",
+      "samples": [
+        {
+          "quote": "AI翻译有个人工翻译几乎不可能具有的优势，那就是它能掌握的语言太多了，8个月前的GPT4就熟练的掌握了26种语言，现在可能超过50种了，这是人类无法做到的，光…",
+          "url": "https://www.zhihu.com/question/633576613/answer/3318842385",
+          "authorName": "平凡",
+          "voteUpCount": 92,
+          "createTime": 1702071754,
+          "editTime": 1702073136
+        },
+        {
+          "quote": "尽管人工智能技术日新月异，但其‘黑箱子’问题和文化、语境、情感等方面的局限性，使得 AI 全面替代翻译工作几乎不可能。 未来，人机协作才是翻译领域的主流趋势。…",
+          "url": "https://www.zhihu.com/question/67366909/answer/1946149086186148825",
+          "authorName": "梅香寒",
+          "voteUpCount": 36,
+          "createTime": 1756778099,
+          "editTime": 1756778099
+        }
+      ]
+    }
+  ],
+  "reality": {
+    "summary": "AI已压价并接管大量日常翻译，但专业术语和同传仍靠人把关。",
+    "facts": [
+      {
+        "text": "同声传译订单和价格打对折，但AI目前还取代不了同传",
+        "sourceTitle": "曾经日赚过万的同声传译,AI目前还取代不了 ~ 南方人物周刊",
+        "sourceUrl": "https://www.nfpeople.com/article/14398"
+      },
+      {
+        "text": "术语翻错整段意思就偏，机器给通顺词，译者给行业认的词",
+        "sourceTitle": "翻译工作者以后会被机器翻译取代吗? - 知乎",
+        "sourceUrl": "https://www.zhihu.com/question/56677753/answer/2111108434879837487"
+      }
+    ]
+  },
+  "shift": "早些年大家觉得机器只能打下手，高级译员反而更吃香；后来承认中低端翻译会被冲击，但同传这类高端活还有壁垒；再往后看到行业利润先变薄、普通岗位先萎缩，AI接管日常翻译；最近更多人觉得AI在大量场景已经够用，人转向审核、把关和协作。",
+  "guess": {
+    "question": "你现在怎么看 AI 会不会取代翻译？",
+    "eraLabel": "2013—2016",
+    "options": [
+      {
+        "id": "a",
+        "text": "机器暂难取代，高级译员更吃香"
+      },
+      {
+        "id": "b",
+        "text": "机器只是助手，不能完全取代"
+      },
+      {
+        "id": "c",
+        "text": "翻译会被取代，职业会萎缩"
+      }
+    ],
+    "majorityId": "a",
+    "majorityNote": "那几年赞最多的 5 条回答里，站这边的那条赞最多。"
+  },
+  "disclaimer": "以上由 AI 根据知乎搜索摘要整理，可能有偏差，点原文看完整语境。"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "liuliang-film",
+  "status": "draft",
+  "question": "如果《诛仙》电影票房不差，是否会让流量电影继续卷土重来？",
+  "questionUrl": "https://www.zhihu.com/question/344348856",
+  "eraYear": 2019,
+  "category": "生活",
+  "hook": "2019 年，流量明星主演的《诛仙》上映首日票房破亿",
+  "options": [
+    {
+      "id": "a",
+      "stance": "会，还会变本加厉",
+      "quote": "会的，不仅如此，还会变本加厉。",
+      "answerUrl": "https://www.zhihu.com/question/344348856/answer/823116281",
+      "authorName": "九禾禾",
+      "showName": false,
+      "voteUpCount": 3616,
+      "createTime": 1568430034,
+      "editTime": 1568453078,
+      "verdict": "premise_changed",
+      "verdictNote": "2025 年流量明星主演的《射雕》只拿到 6.89 亿元，同档《哪吒2》约 154 亿元",
+      "reasoning": "从资本会操纵舆论推"
+    },
+    {
+      "id": "b",
+      "stance": "不会，资本跟着最卖座的题材走",
+      "quote": "当看到最高票房的几部电影是什么题材的，他们也就投什么题材，仅此而已。",
+      "answerUrl": "https://www.zhihu.com/question/344348856/answer/823199521",
+      "authorName": "莫忘闲",
+      "showName": true,
+      "voteUpCount": 387,
+      "createTime": 1568435172,
+      "editTime": 1568437493,
+      "verdict": "confirmed",
+      "verdictNote": "2025 年动画电影票房 252 亿元，占全年近一半，钱流向了最卖座的题材",
+      "reasoning": "从票房榜看资本流向"
+    }
+  ],
+  "reality": {
+    "summary": "流量电影没有卷土重来；最卖座的是《哪吒2》，钱跟着它往动画涌",
+    "facts": [
+      {
+        "text": "2025 年春节档，流量明星主演的《射雕》最终票房 6.89 亿元，同档《哪吒2》约 154 亿元",
+        "sourceTitle": "《哪吒2》下映，肖战《射雕》与《熊出没》今晚都将下映（极目新闻，凤凰网转载）",
+        "sourceUrl": "https://news.ifeng.com/c/8kbhHS1ytbD",
+        "publishTime": "2025-06"
+      },
+      {
+        "text": "2025 年动画电影票房 252.43 亿元，占全年电影票房近一半",
+        "sourceTitle": "数读2025：动画电影票房超250亿（界面新闻）",
+        "sourceUrl": "https://www.jiemian.com/article/13868397.html",
+        "publishTime": "2026-01"
+      }
+    ]
+  },
+  "lesson": "说中的一方不看一部片的成败，看票房榜：资本只追最赚钱的题材。当时票房前几名都不靠流量明星，钱就不会一直押在流量上。判断一股风气会不会回来，看钱往哪儿流。",
+  "today": {
+    "text": "今天的新问题是：粉丝肯花钱，流量明星的电影为什么几个亿就到头了。",
+    "hotQuestion": "既然粉丝这么愿砸钱，为什么流量明星电影的票房总是上不去呢？",
+    "hotUrl": "https://www.zhihu.com/question/477119946"
+  },
+  "kanshan": "3616 赞担心的事，后来没有发生。"
+}

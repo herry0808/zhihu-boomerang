@@ -1,0 +1,75 @@
+{
+  "siteTitle": "知乎回旋镖",
+  "siteSubtitle": "回到当年，你会怎么判断？",
+  "demoSet": [
+    "ai-programmer",
+    "ebook-paper",
+    "ev-replace"
+  ],
+  "squareUrl": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p3",
+  "startButton": "回到当年 · 3 题 45 秒",
+  "verdictLabels": {
+    "confirmed": "已被现实印证",
+    "premise_changed": "前提已变",
+    "evolving": "仍在演化",
+    "insufficient": "信息不足，请看原文"
+  },
+  "editLabels": {
+    "original": "原文未改",
+    "edited": "事后编辑过"
+  },
+  "profiles": [
+    {
+      "id": "shiguan",
+      "title": "时间线史官",
+      "text": "风向变了三回，原帖还夹在你书里。"
+    },
+    {
+      "id": "fanche",
+      "title": "十成翻车员",
+      "text": "判断还握在手里，车先走了。"
+    },
+    {
+      "id": "guaiwan",
+      "title": "拐弯预报员",
+      "text": "风还没拐弯，你的围巾先知道了。"
+    },
+    {
+      "id": "buke",
+      "title": "窗外事补课生",
+      "text": "窗外那点事，今天亲自来敲窗。"
+    },
+    {
+      "id": "peilian",
+      "title": "回旋镖陪练",
+      "text": "接住的算眼光，漏掉的算陪练费。"
+    }
+  ],
+  "loading": [
+    "正在翻那几年的回答……",
+    "正在查今天的情况……",
+    "正在把当年和今天放在一起……"
+  ],
+  "errors": {
+    "NO_OLD_CONTENT": "这个话题当年讨论得太少，换一个试试？",
+    "QUOTA": "今天的实时对照次数用完了，先玩玩精选题吧。",
+    "SENSITIVE": "这个话题我们不做对照，换一个试试？",
+    "UPSTREAM": "刚才没查成功，稍后再试一次。",
+    "BAD_REQUEST": "请输入 2—30 个字的话题。"
+  },
+  "capsule": {
+    "placeholder": "写下你今天对一件事的判断，比如：五年后，我们还会……",
+    "footer": "我在 {date} 写下这句话，{returnDate} 回来看。"
+  },
+  "share": {
+    "cta": "扫码回到当年，看看你会怎么选"
+  },
+  "guess": {
+    "same": "你和 {era} 年的多数人站在同一边。",
+    "different": "你站在了 {era} 年的少数派这边。"
+  },
+  "watch": {
+    "button": "保持关注，等结果出来",
+    "footer": "我在 {date} 对「{topic}」押了这一边，等时间给答案。"
+  }
+}

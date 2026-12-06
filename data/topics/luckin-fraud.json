@@ -1,0 +1,77 @@
+{
+  "id": "luckin-fraud",
+  "status": "draft",
+  "question": "瑞幸咖啡会因为伪造交易 22 亿事件而破产倒闭吗？相关人员会受到怎样的处罚？",
+  "questionUrl": "https://www.zhihu.com/question/384661878",
+  "eraYear": 2020,
+  "category": "消费",
+  "hook": "瑞幸刚自曝伪造交易 22 亿，人人都在问它会不会倒",
+  "options": [
+    {
+      "id": "a",
+      "stance": "坐实造假，瑞幸基本上凉了",
+      "quote": "坐实财务造假，瑞幸咖啡可以说基本上是凉了。",
+      "answerUrl": "https://www.zhihu.com/question/384661878/answer/1124496872",
+      "authorName": "南瓜先生",
+      "showName": false,
+      "voteUpCount": 1750,
+      "createTime": 1585878244,
+      "editTime": 1585896205,
+      "verdict": "premise_changed",
+      "verdictNote": "信誉崩塌没有导致垮台，瑞幸靠门店和产品重新长了回来",
+      "reasoning": "从信誉崩塌推连锁反应"
+    },
+    {
+      "id": "b",
+      "stance": "关键看咖啡习惯能不能养成，倒了还会有新的",
+      "quote": "最关键的是国内咖啡消费习惯能否培养的起来，如果资本认为可行且概率不低，倒了一个瑞幸，还会有新的瑞幸站起来。",
+      "answerUrl": "https://www.zhihu.com/question/384661878/answer/1126957417",
+      "authorName": "直中取",
+      "showName": false,
+      "voteUpCount": 98,
+      "createTime": 1585962595,
+      "editTime": 1585962595,
+      "verdict": "confirmed",
+      "verdictNote": "喝咖啡的习惯养成了，瑞幸自己也活了下来，2025 年营业利润 50.73 亿元",
+      "reasoning": "看需求能不能养成"
+    },
+    {
+      "id": "c",
+      "stance": "没有优惠券就没人买，长期还是亏",
+      "quote": "有优惠券的咖啡不挣钱，有人买，等没优惠券了，瑞幸咖啡可以挣钱了，恐怕就没人买了。",
+      "answerUrl": "https://www.zhihu.com/question/384645264/answer/1123823579",
+      "authorName": "Andy静石",
+      "showName": false,
+      "voteUpCount": 1071,
+      "createTime": 1585838279,
+      "editTime": 1585841710,
+      "verdict": "premise_changed",
+      "verdictNote": "低价咖啡也做出了利润，瑞幸 2025 年营业利润率 10.3%",
+      "reasoning": "从补贴依赖推需求真伪"
+    }
+  ],
+  "reality": {
+    "summary": "瑞幸没有倒，2025 年收入 492.88 亿元，门店超 3.1 万家",
+    "facts": [
+      {
+        "text": "瑞幸 2025 年全年总净收入同比增长 43.0%，达 492.88 亿元",
+        "sourceTitle": "瑞幸咖啡2025年总净收入超492亿元，门店超3.1万家（新京报）",
+        "sourceUrl": "https://www.bjnews.com.cn/detail/1772167330169158.html",
+        "publishTime": "2026-02"
+      },
+      {
+        "text": "截至 2025 年末门店总数达 31048 家，全年净增 8708 家",
+        "sourceTitle": "瑞幸咖啡：2025年净增门店8708家 门店总数达31048家（中证网）",
+        "sourceUrl": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260226_6538692.html",
+        "publishTime": "2026-02"
+      }
+    ]
+  },
+  "lesson": "看“大家会不会养成喝咖啡的习惯”的判断，比只盯着“这家公司出了丑闻”更经得起时间。丑闻能重创一家公司，决定这门生意死活的，是需求在不在。",
+  "today": {
+    "text": "今天大家争的是：瑞幸为什么还在各个平台卖 9.9 元券，而不直接降价？还是那张优惠券的账。",
+    "hotQuestion": "为什么瑞幸要在各大平台卖 9.9 元券，而不是直接降价为 9.9？背后有哪些商业考量？",
+    "hotUrl": "https://www.zhihu.com/question/2047709285535015721"
+  },
+  "kanshan": "当年喊凉的那杯，今天还在你手里。"
+}

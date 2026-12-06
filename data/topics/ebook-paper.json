@@ -1,0 +1,77 @@
+{
+  "id": "ebook-paper",
+  "status": "draft",
+  "question": "电子书最终会取代纸质书吗？为什么？",
+  "questionUrl": "https://www.zhihu.com/question/20279435",
+  "eraYear": 2015,
+  "category": "生活",
+  "hook": "2015 年，Kindle 正火，不少人在地铁上读电子书",
+  "options": [
+    {
+      "id": "a",
+      "stance": "会，纸质书迟早被边缘化",
+      "quote": "所谓取代，并非是让纸质书绝迹，而是说电子书迟早可以满足阅读的核心需求，让纸质书边缘化。",
+      "answerUrl": "https://www.zhihu.com/question/20279435/answer/51331155",
+      "authorName": "王捷",
+      "showName": false,
+      "voteUpCount": 566,
+      "createTime": 1434268499,
+      "editTime": 1783656714,
+      "verdict": "premise_changed",
+      "verdictNote": "十年后纸质书仍是最多人首选的阅读方式（45.9%），没有被边缘化",
+      "reasoning": "从自己的阅读场景推"
+    },
+    {
+      "id": "b",
+      "stance": "分书看：小说会换成电子，图册菜谱不会",
+      "quote": "纯文字的小说，至少就我而言，电子阅读已经可以完全取代纸质书了。",
+      "answerUrl": "https://www.zhihu.com/question/20279435/answer/51335290",
+      "authorName": "cOMMANDO",
+      "showName": true,
+      "voteUpCount": 191,
+      "createTime": 1434271173,
+      "editTime": 1434271942,
+      "verdict": "confirmed",
+      "verdictNote": "纸书和数字阅读“场景分工”并存，正是 2025 年全国阅读调查的结论",
+      "reasoning": "按书的类型和用途分"
+    },
+    {
+      "id": "c",
+      "stance": "会，纸质书最后进博物馆",
+      "quote": "纸质书被电子书取代会是以纸质书的消失为结局吗？不会，纸质书会出现在博物馆。",
+      "answerUrl": "https://www.zhihu.com/question/20279435/answer/52723844",
+      "authorName": "蔡先生",
+      "showName": false,
+      "voteUpCount": 37,
+      "createTime": 1435250956,
+      "editTime": 1435251047,
+      "verdict": "premise_changed",
+      "verdictNote": "2025 年人均读纸质书 4.81 本，比上年还多，纸书没进博物馆",
+      "reasoning": "类比石器被取代"
+    }
+  ],
+  "reality": {
+    "summary": "2025 年人均读纸质书 4.81 本、电子书 3.58 本，两者长期并存",
+    "facts": [
+      {
+        "text": "2025 年成年国民人均读纸质书 4.81 本、电子书 3.58 本；45.9% 的人仍首选纸质书",
+        "sourceTitle": "第二十三次全国国民阅读调查发布（央广网）",
+        "sourceUrl": "https://china.cnr.cn/gdgg/20260420/t20260420_527592755.shtml",
+        "publishTime": "2026-04"
+      },
+      {
+        "text": "2025 年图书零售码洋 1104 亿元，规模小幅下降，短视频直播成为最大卖书渠道",
+        "sourceTitle": "2025年开卷图书零售市场趋势洞察（新京报）",
+        "sourceUrl": "https://www.bjnews.com.cn/detail/1767865693169344.html",
+        "publishTime": "2026-01"
+      }
+    ]
+  },
+  "lesson": "按“什么书、什么场景”来分的判断最经得起时间：读小说上了手机，看图册、陪孩子读书还用纸。与其问“会不会取代”，不如问“在哪些场景取代”。",
+  "today": {
+    "text": "今天的问题换成了“有了 AI，还要不要读书”，又在问新工具会不会让旧方式消失。",
+    "hotQuestion": "AI 时代，阅读还是人类的「刚需」吗？",
+    "hotUrl": "https://www.zhihu.com/question/1899868096937857508"
+  },
+  "kanshan": "有位答主今年自己回来，补了一段“回旋镖”。"
+}

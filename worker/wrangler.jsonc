@@ -1,0 +1,12 @@
+{
+  // 知乎回旋镖：静态页面（site/dist）+ /api/echo；密钥用 wrangler secret 放，不写进文件
+  "name": "zhihu-boomerang",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "verygoodperson.top", "custom_domain": true }],
+  "assets": { "directory": "../site/dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "vars": { "DAILY_ECHO_LIMIT": "300" },
+  "observability": { "enabled": true }
+}

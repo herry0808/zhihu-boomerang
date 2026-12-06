@@ -1,0 +1,69 @@
+{
+  "id": "online-edu",
+  "status": "draft",
+  "question": "为什么说在线教育在未来两年会迎来爆发期？会像电商一样普及吗？",
+  "questionUrl": "https://www.zhihu.com/question/20756580",
+  "eraYear": 2013,
+  "category": "教育",
+  "hook": "2013 年，在线教育融资不断，人人都说它是下一个电商",
+  "options": [
+    {
+      "id": "a",
+      "stance": "不会：学校给的是学位，网课给不了",
+      "quote": "在线教育没有占领主流市场的机会，市场空间不足，当然也就谈不上爆发。",
+      "answerUrl": "https://www.zhihu.com/question/20756580/answer/16170435",
+      "authorName": "Luo Patrick",
+      "showName": true,
+      "voteUpCount": 656,
+      "createTime": 1361178337,
+      "editTime": 1362538616,
+      "verdict": "confirmed",
+      "verdictNote": "2024 年高等教育毛入学率 60.8%，学位还得进学校拿，网课没进主战场",
+      "reasoning": "从“学校卖的是学位”推"
+    },
+    {
+      "id": "b",
+      "stance": "会：在线学习会像网购一样普及",
+      "quote": "人们在线学习，就好比现在上网买东西那样普及。",
+      "answerUrl": "https://www.zhihu.com/question/20756580/answer/16079863",
+      "authorName": "潘欣",
+      "showName": false,
+      "voteUpCount": 156,
+      "createTime": 1359728547,
+      "editTime": 1359892280,
+      "verdict": "premise_changed",
+      "verdictNote": "引的是徐小平的预测。疫情时网课一度 4.23 亿人用，后来线上培训机构压减 87.1%",
+      "reasoning": "照电商崛起的路推"
+    }
+  ],
+  "reality": {
+    "summary": "网课在疫情时一度人人都用，但没有取代学校，拿学位还得进校门",
+    "facts": [
+      {
+        "text": "截至 2020 年 3 月，我国在线教育用户规模达 4.23 亿",
+        "sourceTitle": "CNNIC报告：我国在线教育用户规模达4.23亿（新京报）",
+        "sourceUrl": "https://www.bjnews.com.cn/detail/158804698515568.html",
+        "publishTime": "2020-04"
+      },
+      {
+        "text": "“双减”一年多后，线上学科类培训机构压减 87.1%，线下压减 95.6%",
+        "sourceTitle": "“双减”以来线下机构压减达95.6%（界面新闻）",
+        "sourceUrl": "https://www.jiemian.com/article/8051420.html",
+        "publishTime": "2022-09"
+      },
+      {
+        "text": "2024 年全国高等教育毛入学率 60.8%，在学总规模 4846 万人",
+        "sourceTitle": "2024年全国教育事业发展统计公报（澎湃新闻转载）",
+        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_30965649",
+        "publishTime": "2025-06"
+      }
+    ]
+  },
+  "lesson": "说中的一方先问在线教育卖的是什么：学校给学位，网课只给知识和技能，学位更值钱，主战场就进不去。这和电商抢下整个百货市场不一样。判断新东西能不能普及，先看它给不给得出旧东西最值钱的那样。",
+  "today": {
+    "text": "AI 来了，大家又在问学校会不会被取代，问法和当年几乎一样。",
+    "hotQuestion": "AI教育能取代学校教育吗？",
+    "hotUrl": "https://www.zhihu.com/question/488835890"
+  },
+  "kanshan": "这一次，当年的高赞说中了。"
+}

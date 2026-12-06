@@ -1,0 +1,10 @@
+{
+  "name": "zhihu-boomerang",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "npm --prefix site run dev",
+    "build": "npm --prefix site run build",
+    "check": "node contract/check-data.mjs data/topics --copy data/copy.json"
+  }
+}

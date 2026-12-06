@@ -1,0 +1,77 @@
+{
+  "id": "self-driving",
+  "status": "draft",
+  "question": "自动驾驶攻破的难点在哪，何时能到 Level 5？",
+  "questionUrl": "https://www.zhihu.com/question/65799732",
+  "eraYear": 2017,
+  "category": "科技",
+  "hook": "奥迪 A8 号称首款 L3 量产车，车企扎堆喊 2020 年量产自动驾驶",
+  "options": [
+    {
+      "id": "a",
+      "stance": "保守估计，L4 会在 2025 年前普及",
+      "quote": "在这个做预测随时都可能会被打脸的时代，仅做一个保守估计：L4会在2025年前普及。",
+      "answerUrl": "https://www.zhihu.com/question/65799732/answer/238516359",
+      "authorName": "陈光",
+      "showName": false,
+      "voteUpCount": 4943,
+      "createTime": 1506945437,
+      "editTime": 1648646335,
+      "verdict": "premise_changed",
+      "verdictNote": "到 2025 年普及的是 L2 辅助驾驶，L3 才刚在封闭路段试点",
+      "reasoning": "按技术分级一级级推"
+    },
+    {
+      "id": "b",
+      "stance": "2020 年各大车企就会量产自动驾驶",
+      "quote": "为什么自动驾驶也要在2020年凑热闹，因为这一年正是一众车企带来自动驾驶量产化车的年份。",
+      "answerUrl": "https://zhuanlan.zhihu.com/p/27828160",
+      "authorName": "吉姆快开车",
+      "showName": false,
+      "voteUpCount": 160,
+      "createTime": 1499782095,
+      "editTime": 1499782095,
+      "verdict": "premise_changed",
+      "verdictNote": "2020 年没等来量产自动驾驶，首批 L3 车型 2025 年底才获准有条件上路",
+      "reasoning": "看车企公布的时间表"
+    },
+    {
+      "id": "c",
+      "stance": "先在限定场景落地，再一步步扩大",
+      "quote": "对于私人车辆，其自动驾驶的应用普及也可以按照场景的不同范围逐步扩大：例如先在高速公路上实现；然后是停车场，最后才是开放道路。",
+      "answerUrl": "https://zhuanlan.zhihu.com/p/22911170",
+      "authorName": "地平线HorizonRobotics",
+      "showName": true,
+      "voteUpCount": 768,
+      "createTime": 1476278114,
+      "editTime": 1476278114,
+      "verdict": "confirmed",
+      "verdictNote": "现实正是这条路：辅助驾驶先普及，L3 只在限定路段试点",
+      "reasoning": "按场景难易分步走"
+    }
+  ],
+  "reality": {
+    "summary": "辅助驾驶已装进六成多新车，真正能放手的 L3 只在限定路段试点",
+    "facts": [
+      {
+        "text": "2025 年前三季度，具备 L2 组合驾驶辅助功能的乘用车新车渗透率达 64%",
+        "sourceTitle": "2025年中国汽车产业：“规模答卷”优异 “质量赛道”争先（新华网）",
+        "sourceUrl": "http://www.news.cn/fortune/20260122/5c8ffd7f675a4c8bb30fb50eb3919564/c.html",
+        "publishTime": "2026-01"
+      },
+      {
+        "text": "工信部附条件许可的两款 L3 车型，只能在无行人穿行的封闭路段、单车道内使用",
+        "sourceTitle": "自动驾驶试点落地 规则供给亟待跟进（澎湃新闻）",
+        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34410720",
+        "publishTime": "2026-11"
+      }
+    ]
+  },
+  "lesson": "把大目标拆成一个个能先落地的场景，这种判断比报一个年份更经得起时间。新技术多半是按先易后难一块块铺开的，很少在某一年突然整体到来。",
+  "today": {
+    "text": "今天大家争的是：现在买的“L3 架构”车，以后能不能直接升级成 L3。还是在问那一天哪年来。",
+    "hotQuestion": "27年L3政策落地，现在鸿蒙智行所有采用L3架构的车型，就会自动升级L3了吗？",
+    "hotUrl": "https://www.zhihu.com/question/2105603861725573671"
+  },
+  "kanshan": "报年份的都没等到，讲路径的走到了。"
+}

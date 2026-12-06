@@ -1,0 +1,69 @@
+{
+  "id": "five-g",
+  "status": "draft",
+  "question": "5G 网络将会怎样改变世界？",
+  "questionUrl": "https://www.zhihu.com/question/28593566",
+  "eraYear": 2016,
+  "category": "科技",
+  "hook": "2016 年，5G 标准还在制定，人人都在畅想它带来的新世界",
+  "options": [
+    {
+      "id": "a",
+      "stance": "会吹出一个又一个风口，新应用层出不穷",
+      "quote": "相信5G这阵妖风一定会吹出一个又一个的风口，越来越多的应用会应运而生。",
+      "answerUrl": "https://www.zhihu.com/question/28593566/answer/132126627",
+      "authorName": "见微",
+      "showName": false,
+      "voteUpCount": 2007,
+      "createTime": 1479609793,
+      "editTime": 1479622288,
+      "verdict": "premise_changed",
+      "verdictNote": "5G 用户已有 12.04 亿，但手机上没冒出离了 5G 就用不了的新应用",
+      "reasoning": "从网速参数推"
+    },
+    {
+      "id": "b",
+      "stance": "手机上变不了多少，变化在工业",
+      "quote": "但从移动设备的角度来讲，除非能大幅度降低终端设备的耗电量，否则不会改变什么。",
+      "answerUrl": "https://www.zhihu.com/question/28593566/answer/133056977",
+      "authorName": "dhew",
+      "showName": true,
+      "voteUpCount": 36,
+      "createTime": 1480124420,
+      "editTime": 1480124420,
+      "verdict": "confirmed",
+      "verdictNote": "5G 已用在 97 个国民经济大类中的 86 个，建成 5G 工厂 1260 个",
+      "reasoning": "从手机电池和耗电推"
+    }
+  ],
+  "reality": {
+    "summary": "5G 铺遍全国，手机用起来和 4G 差不多，真正的变化发生在工厂里",
+    "facts": [
+      {
+        "text": "截至 2025 年底，5G 移动电话用户 12.04 亿户，5G 基站 483.8 万个",
+        "sourceTitle": "我国5G基站数达483.8万个（新华网）",
+        "sourceUrl": "https://www.news.cn/tech/20260128/9aa84ad408a7486a9f14b5a725b0cc45/c.html",
+        "publishTime": "2026-01"
+      },
+      {
+        "text": "5G 应用已融入 97 个国民经济大类中的 86 个，培育 5G 工厂 1260 个",
+        "sourceTitle": "我国“5G+工业互联网”进入规模化应用新阶段（新华网）",
+        "sourceUrl": "https://www.news.cn/tech/20251124/9658c6ff799f487fbc11c5e0096735a5/c.html",
+        "publishTime": "2025-11"
+      },
+      {
+        "text": "多数用户觉得 5G 和 4G 体验差别不大，杀手级应用迟迟没有出现",
+        "sourceTitle": "5G建设即将收官，杀手级应用还在路上（界面新闻）",
+        "sourceUrl": "https://www.jiemian.com/article/7282679.html",
+        "publishTime": "2022-04"
+      }
+    ]
+  },
+  "lesson": "说中的一方没盯着网速参数，而是看手机电池：芯片和屏幕的耗电不降，网再快人也用不上。不怕耗电的是工厂里的机器，变化就先发生在那儿。判断新技术会改变什么，先找出真正卡住用户的那一环。",
+  "today": {
+    "text": "现在轮到 6G，大家又在畅想它会怎样改变生活。",
+    "hotQuestion": "6G 技术普及后，除了更快网速，还能给生活带来哪些变革？",
+    "hotUrl": "https://www.zhihu.com/question/2074092112170203005"
+  },
+  "kanshan": "36 赞的那条，盯的是手机电池。"
+}
