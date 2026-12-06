@@ -5,6 +5,7 @@
 知乎黑客松 S3 · AI × 知识与探索 赛道作品。
 
 - 体验：https://verygoodperson.top （免登录，电脑和手机都能打开）
+- 演示视频（3 分钟）：https://www.zhihu.com/pin/2113098616302838614
 - 产品说明计划书：[docs/产品说明计划书.md](docs/产品说明计划书.md)
 - 演示视频脚本：[docs/演示视频脚本.md](docs/演示视频脚本.md)
 
