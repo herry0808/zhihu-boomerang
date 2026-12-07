@@ -4,6 +4,7 @@ import { beijingDate } from './dates.mjs';
 import { collectEchoEvidence } from './echo-evidence.mjs';
 import { buildEchoMessages, buildEchoResult, EchoOutputError } from './echo-result.mjs';
 import { createZhihuClient } from './zhihu.mjs';
+import { handleAuthRequest } from './auth.mjs';
 import copy from '../../data/copy.json' with { type: 'json' };
 
 const STATUS = { BAD_REQUEST: 400, SENSITIVE: 400, NO_OLD_CONTENT: 422, QUOTA: 429, UPSTREAM: 502 };
@@ -95,6 +96,9 @@ async function echo(request, env, ctx, url) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith('/api/auth/')) {
+      return handleAuthRequest(request, env, url);
+    }
     if (url.pathname === '/api/echo') {
       if (request.method !== 'GET') return json(405, errorBody('BAD_REQUEST'), { Allow: 'GET' });
       return echo(request, env, ctx, url);

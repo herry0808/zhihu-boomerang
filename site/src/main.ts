@@ -10,6 +10,8 @@ import { installAudio, audio } from './audio';
 import './splash.css';
 import { mountSplash } from './splash';
 import { asset } from './ui';
+import './auth.css';
+import { initAuth, notifySplashEntered } from './auth';
 
 installTextures();
 installSparkle();
@@ -38,7 +40,10 @@ function route() {
 
 addEventListener('hashchange', route);
 route();
-// 开屏（时间裂隙 2015 ⇄ 2026）：直接打开首页时放一次，点进来就露出底下的首页；从话题页回来不放
-if ((location.hash.replace(/^#/, '') || '/') === '/') {
-  mountSplash({ assets: { img2015: asset('assets/splash/c-2015.webp'), img2026: asset('assets/splash/c-2026.webp'), logo: asset('assets/splash/boomerang.svg') }, onEnter: () => {} });
+const authParam = new URLSearchParams(location.search).get('auth');
+// 开屏（时间裂隙 2015 ⇄ 2026）：直接打开首页时放一次，点进来就露出底下的首页；从话题页或 OAuth 回调回来不重复放
+const willMountSplash = (location.hash.replace(/^#/, '') || '/') === '/' && !authParam;
+if (willMountSplash) {
+  mountSplash({ assets: { img2015: asset('assets/splash/c-2015.webp'), img2026: asset('assets/splash/c-2026.webp'), logo: asset('assets/splash/boomerang.svg') }, onEnter: () => notifySplashEntered() });
 }
+void initAuth({ waitForSplash: willMountSplash });

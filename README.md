@@ -4,7 +4,7 @@
 
 知乎黑客松 S3 · AI × 知识与探索 赛道作品。
 
-- 体验：https://verygoodperson.top （免登录，电脑和手机都能打开）
+- 体验：https://verygoodperson.top （支持知乎账号一键登录，电脑和手机都能打开）
 - 演示视频（3 分钟）：https://www.zhihu.com/pin/2113098616302838614
 - 产品说明计划书：[docs/产品说明计划书.md](docs/产品说明计划书.md)
 - 演示视频脚本：[docs/演示视频脚本.md](docs/演示视频脚本.md)
@@ -17,8 +17,8 @@
 site/       前端（Vite + TypeScript，原生 DOM）
   src/        页面：开屏 splash、河边街区 river、话题七章 topic、任意话题 echo、称号卡 title、音效 audio
   public/     油画、刘看山、音乐等素材
-worker/     Cloudflare Worker：托管静态页面 + GET /api/echo（任意话题）
-  src/        知乎搜索与直答调用、取证、结果整理、禁区词、限流
+worker/     Cloudflare Worker：托管静态页面 + /api/auth/* 知乎 OAuth 登录 + GET /api/echo（任意话题）
+  src/        知乎 OAuth 登录、知乎搜索与直答调用、取证、结果整理、禁区词、限流
   dev.mjs     本机联调接口
   pregen.mjs  预先生成推荐话题的结果
 data/
