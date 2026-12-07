@@ -30,7 +30,7 @@
 
 .ev-pair { margin-top: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
 .ev-card { background: var(--paper); padding: 22px 24px; border-radius: 6px; box-shadow: 0 10px 20px -14px rgba(60, 40, 10, .5); }
-.ev-card h5 { font: 800 13px var(--display); letter-spacing: .14em; color: var(--rust); margin-bottom: 10px; }
+.ev-card h5 { font: 800 15px var(--display); letter-spacing: .14em; color: var(--rust); margin-bottom: 10px; }
 .ev-card p { font-size: 17px; line-height: 1.8; font-weight: 600; }
 
 /* 左边的时间轴和右下角的年份（里程表一样滚） */
