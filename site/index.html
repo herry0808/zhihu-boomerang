@@ -6,9 +6,21 @@
 <title>知乎回旋镖 · 十年前知乎吵过的问题，今天谁说中了？</title>
 <meta name="description" content="回到十年前的知乎，用今天的眼光猜一猜：当年哪条说中了。">
 <link rel="icon" href="assets/boomerang.svg">
+<script>
+/* 刚发布新版本的几秒内，个别节点可能拿到新页面却取不到新脚本：取不到就自动重载一次，再不行给出可点的重试 */
+addEventListener('error', function (e) {
+  var t = e.target;
+  if (!t || !(t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && t.rel === 'stylesheet'))) return;
+  var first = false;
+  try { first = !sessionStorage.getItem('boot-retry'); sessionStorage.setItem('boot-retry', '1'); } catch (_) {}
+  if (first) { setTimeout(function () { location.reload(); }, 800); return; }
+  var m = document.getElementById('boot-msg');
+  if (m) { m.textContent = '网络不稳，点这里重新载入'; m.style.opacity = '1'; m.style.textDecoration = 'underline'; m.style.cursor = 'pointer'; m.onclick = function () { location.reload(); }; }
+}, true);
+</script>
 </head>
 <body>
-<div id="app"></div>
+<div id="app"><div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#f3e7cf;color:#1d1a15;font-family:'PingFang SC','Microsoft YaHei',sans-serif"><b style="font-size:28px;letter-spacing:2px">知乎回旋镖</b><span id="boot-msg" style="font-size:14px;opacity:.6">正在载入…</span></div></div>
 <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

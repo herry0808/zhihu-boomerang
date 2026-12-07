@@ -97,6 +97,11 @@ img { display: block; }
 .conf span { font-weight: 800; font-size: 17px; margin-right: 6px; }
 .conf button { padding: 12px 22px; border-radius: 999px; background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink), 0 3px 0 var(--ink); font-weight: 900; font-size: 17px; }
 .conf button:hover { background: var(--sun); }
+@media (max-width: 600px) {
+  .conf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .conf span { grid-column: 1 / -1; margin-right: 0; }
+  .conf button { padding: 12px 0; }
+}
 
 /* ---------- 盖章 ---------- */
 .stamp { display: inline-block; padding: 6px 12px; border: 3px solid currentColor; border-radius: 6px; font: 900 16px var(--display); letter-spacing: .12em; transform: rotate(-9deg); animation: stamp .45s cubic-bezier(.2,1.6,.4,1) both; mix-blend-mode: multiply; }

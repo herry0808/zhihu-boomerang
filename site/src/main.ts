@@ -13,6 +13,7 @@ import { asset } from './ui';
 import './auth.css';
 import { initAuth, notifySplashEntered } from './auth';
 
+try { sessionStorage.removeItem('boot-retry'); } catch { /* 无痕模式等取不到时不影响启动 */ }
 installTextures();
 installSparkle();
 installAudio();
